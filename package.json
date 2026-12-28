@@ -1,6 +1,6 @@
 {
   "name": "nous-girl-theme",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "type": "module",
   "description": "A warm monochrome theme for Hermes Desktop and the Agent CLI, with CLI skins for the terminal.",
