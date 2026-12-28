@@ -16,7 +16,7 @@ export const nousGirlTheme = {
     foreground: '#161512',
     card: '#EDE9DD',
     cardForeground: '#161512',
-    muted: '#D8D2C1',
+    muted: '#DCD6C6',
     mutedForeground: '#5F5B52',
     popover: '#EDE9DD',
     popoverForeground: '#161512',

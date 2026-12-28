@@ -5,7 +5,8 @@
   "type": "module",
   "description": "A warm monochrome theme for Hermes Desktop and the Agent CLI, with CLI skins for the terminal.",
   "scripts": {
-    "check": "node --check desktop/plugin.js"
+    "check": "node --check desktop/plugin.js && node --test tests/skin-regressions.test.mjs",
+    "test": "node --test tests/skin-regressions.test.mjs"
   },
   "author": "Miguel Euraque",
   "license": "MIT"
